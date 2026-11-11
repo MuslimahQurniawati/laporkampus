@@ -33,6 +33,7 @@ router.post('/register', async (req, res) => {
         nim: newUser.nim,
         nama: newUser.nama,
         role: newUser.role || 'mahasiswa',
+        fotoProfil: newUser.fotoProfil || null,
       },
     });
   } catch (error) {
@@ -67,6 +68,7 @@ router.post('/login', async (req, res) => {
         nim: user.nim,
         nama: user.nama,
         role: user.role || 'mahasiswa',
+        fotoProfil: user.fotoProfil || null,
       },
     });
   } catch (error) {

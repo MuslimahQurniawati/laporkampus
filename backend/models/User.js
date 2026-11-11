@@ -22,6 +22,10 @@ const userSchema = new mongoose.Schema(
       enum: ['mahasiswa', 'admin'],
       default: 'mahasiswa',
     },
+    fotoProfil: {
+      type: String,
+      default: null,
+    },
   },
   {
     timestamps: true,
