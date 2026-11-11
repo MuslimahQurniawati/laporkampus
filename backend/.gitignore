@@ -2,3 +2,6 @@ node_modules
 .env
 public/uploads/*
 !public/uploads/.gitkeep
+
+# Ignore file konfigurasi yang berisi API Key
+.agents/mcp_config.json
