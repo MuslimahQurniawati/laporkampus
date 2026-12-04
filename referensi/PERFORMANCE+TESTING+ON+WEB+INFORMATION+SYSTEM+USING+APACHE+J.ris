@@ -1,0 +1,20 @@
+TY  - JOUR
+TI  - PERFORMANCE TESTING ON WEB INFORMATION SYSTEM USING APACHE JMETER AND BLAZEMETER
+PY  - %2023/%12/%11
+Y2  - %2026/%12/%04
+JF  - Jurnal Ilmiah Ilmu Terapan Universitas Jambi
+JA  - Jur. Ilmh. Ilm. Ter. Un. Ja
+VL  - 7
+IS  - 2
+SE  - Applied Science
+LA  - en
+KW  - Apache JMeter
+KW  - BlazeMeter
+KW  - Load Testing
+KW  - Response Time
+KW  - Skalabitity
+DO  - 10.22437/jiituj.v7i2.28440
+UR  - https://doi.org/10.22437/jiituj.v7i2.28440
+SP  - 138-149
+AB  - The Abiansemal Bali Global Vocational School Teacher Information System is a web-based application that makes teachers' work easier, which is the implementation of applied science in the field of technology. As the number of teachers increases, server performance needs to be evaluated to ensure it can handle requests from each teacher. This research tested the performance of an Information System Website using two tools, namely Apache JMeter and BlazeMeter. This test includes four modules: login page, updating teacher profile, uploading images, and creating questions. Testing uses 50 and 100 samples with a ramp-up period of 10 seconds and several loops of 1. Test results show that the system works well on these modules, with a stable average response time, increased throughput, and decreased deviation. This information reveals system performance and can help make improvements and optimizations to improve the speed and quality of the user experience. Performance testing with Apache JMeter and BlazeMeter is a useful method for testing the performance of web-based information systems.
+ER  -
